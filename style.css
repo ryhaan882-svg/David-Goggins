@@ -1,0 +1,39 @@
+/* Basic styles for body */
+body {
+  background-color: #f0f0f0;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+/* Title */
+.title {
+  font-family: 'Courier New', Courier, monospace;
+  color: black;
+  text-align: center;
+}
+
+/* Paragraph colors and fonts */
+.black-text {
+  color: black;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.black-text {
+  color: #FF4500;
+  font-family: 'Georgia', serif;
+}
+
+.black-text {
+  color: black;
+  font-family: 'Trebuchet MS', sans-serif;
+}
+
+.black-text {
+  color: black;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+.black-text {
+  color: black;
+  font-family: 'Lucida Console', Monaco, monospace;
+}
